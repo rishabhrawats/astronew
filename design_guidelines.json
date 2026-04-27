@@ -1,0 +1,95 @@
+{
+  "theme": "light",
+  "archetype": "Archetype 5 (Jewel & Luxury) mixed with Archetype 1 (Organic & Earthy)",
+  "aesthetic_style": "Editorial-mystic, high-end consulting, luxury typography, asymmetrical scroll-driven storytelling",
+  "colors": {
+    "background": "#FBF9F6",
+    "surface": "#FFFFFF",
+    "surface_alt": "#F2EBE1",
+    "primary": "#4A1525",
+    "secondary": "#C6A87C",
+    "text_primary": "#1A1A1A",
+    "text_secondary": "#5A5A5A",
+    "border": "#E5DACE"
+  },
+  "typography": {
+    "font_families": {
+      "heading": "Cormorant Garamond, serif",
+      "body": "Outfit, sans-serif"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl tracking-tighter font-light",
+      "h2": "text-4xl md:text-5xl tracking-tight font-medium",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "body": "text-base md:text-lg leading-relaxed text-[#5A5A5A]",
+      "overline": "text-sm uppercase tracking-[0.2em] font-semibold text-[#C6A87C]"
+    }
+  },
+  "layout_and_spacing": {
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-24 md:py-32",
+    "grid_system": "Asymmetrical Tetris grid for marketing sections. Use empty columns for negative space.",
+    "border_radius": "rounded-none or minimal rounded-sm (2px) to keep the sharp editorial feel",
+    "image_treatment": "No heavy overlays on hero. If text overlaps image, use a subtle gradient fade. Images should feel like high-end magazine spreads."
+  },
+  "components_and_interactions": {
+    "navigation": "Sticky, Glassmorphism (backdrop-blur-xl bg-[#FBF9F6]/80). Minimalist, border-b only if needed.",
+    "hero": "Massive typography. Use 'richa_portrait' or 'hero_mystic_finance' as a parallax background or floating side element. Dual CTAs (Primary: deep maroon, Secondary: outline).",
+    "buttons": "Primary: bg-[#4A1525] text-white hover:bg-[#3A101C]. Secondary: border border-[#4A1525] text-[#4A1525] hover:bg-[#F2EBE1]. Always sharp edges (rounded-none) or very subtle (rounded-sm).",
+    "service_cards": "Go cardless or flat rectangular. Image on top or side, ample padding, editorial feel.",
+    "animations": "Framer Motion. Smooth fade-up reveals on scroll. Key hero elements can have slow, subtle floating animations. Use Lenis for smooth momentum scrolling.",
+    "icons": "Use Phosphor Icons (yarn add @phosphor-icons/react) with Thin or Light weight for an elegant look. Banned: chunky icons."
+  },
+  "media": {
+    "images": {
+      "hero_background": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/cb75f46d-a382-4903-8af7-e75a24132e3a/images/431e216267583eba5be997ff9be1b25a415022e944879236846a974883d9e859.png",
+        "description": "Abstract cinematic composition blending ancient golden geometric vastu patterns with subtle upward financial growth lines."
+      },
+      "service_vastu_corporate": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/cb75f46d-a382-4903-8af7-e75a24132e3a/images/10d6e380a55255b3b06cd2fba097d4a6091979975a4a48418631679ad56b50e5.png",
+        "description": "High-end luxury corporate boardroom corner."
+      },
+      "service_vastu_home": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/cb75f46d-a382-4903-8af7-e75a24132e3a/images/5b68192b7d16c449c0b04c78681728cce72cae5c91dd32a390721b1a92d3b795.png",
+        "description": "Serene luxury home office interior."
+      },
+      "service_astrology_money": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/cb75f46d-a382-4903-8af7-e75a24132e3a/images/ae32565f31ae3ee719ea23d398fe1cf2fa1310e36ce100d6d8007df9ed4132f1.png",
+        "description": "Macro photography of an antique gold astrolabe intersecting with modern abstract glass data charts."
+      },
+      "portrait_richa": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/cb75f46d-a382-4903-8af7-e75a24132e3a/images/5433ca41127aa5411557f7fbeaaf9ab3ee16035993dcd25d1efd06716998eb05.png",
+        "description": "High-end editorial portrait of an elegant Indian female corporate executive."
+      }
+    },
+    "logos": {
+      "zee_news": {
+        "url": "https://logo.clearbit.com/zeenews.india.com",
+        "description": "Zee News Logo"
+      },
+      "economic_times": {
+        "url": "https://logo.clearbit.com/economictimes.indiatimes.com",
+        "description": "Economic Times Logo"
+      },
+      "republic_world": {
+        "url": "https://logo.clearbit.com/republicworld.com",
+        "description": "Republic World Logo"
+      },
+      "moneycontrol": {
+        "url": "https://logo.clearbit.com/moneycontrol.com",
+        "description": "Moneycontrol Logo"
+      }
+    }
+  },
+  "specific_instructions_for_main_agent": [
+    "You are using React with .js/.jsx files NOT TypeScript. Ensure all imports and component creations reflect standard ES6 JavaScript React components without type annotations.",
+    "Use Lenis (yarn add @studio-freight/lenis) for smooth momentum scrolling.",
+    "Do NOT use 'Inter' font anywhere. Configure Tailwind to use 'Cormorant Garamond' for headings and 'Outfit' for sans/body. Include these from Google Fonts in index.html or global css.",
+    "Avoid the Shadcn default Card styling (rounded-xl with border and shadow). Go for an editorial, flat, large-padding approach.",
+    "The Hero section should have immense typography (text-6xl or larger) and feel like a high-end luxury editorial. Do not center everything; use asymmetry.",
+    "Form submission must not have a backend. The CTA should construct a WhatsApp URL (e.g., https://wa.me/918452920640?text=...) appending the user's name, phone, and blockages to the message.",
+    "Ensure the 'Featured In' section uses grayscale filter and opacity reduction on logos (filter: grayscale(1) opacity(0.6) hover:opacity-100 transition-all) to maintain aesthetic consistency.",
+    "All interactive elements and inputs MUST have data-testid attributes for testing."
+  ]
+}
