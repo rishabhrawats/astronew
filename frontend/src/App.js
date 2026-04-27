@@ -1,53 +1,47 @@
-import { useEffect } from "react";
-import "@/App.css";
+import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
 
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
+import Navigation from "./components/sections/Navigation";
+import Hero from "./components/sections/Hero";
+import FeaturedIn from "./components/sections/FeaturedIn";
+import Problem from "./components/sections/Problem";
+import Positioning from "./components/sections/Positioning";
+import Services from "./components/sections/Services";
+import Process from "./components/sections/Process";
+import Testimonials from "./components/sections/Testimonials";
+import Insights from "./components/sections/Insights";
+import About from "./components/sections/About";
+import FinalCTA from "./components/sections/FinalCTA";
+import Footer from "./components/sections/Footer";
 
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
-
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
-
+function HomePage() {
   return (
-    <div>
-      <header className="App-header">
-        <a
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
+    <div data-testid="home-page" className="App grain relative">
+      <Navigation />
+      <main className="relative z-[2]">
+        <Hero />
+        <FeaturedIn />
+        <Problem />
+        <Positioning />
+        <Services />
+        <Process />
+        <Testimonials />
+        <Insights />
+        <About />
+        <FinalCTA />
+      </main>
+      <Footer />
     </div>
   );
-};
+}
 
 function App() {
   return (
-    <div className="App">
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
